@@ -61,11 +61,12 @@ The architecture document outlines the following technology choices:
 
 ## Architecture
 
-![Medication Intelligence and Adherence Platform Architecture](assets/architecture.webp)
+![Medication Intelligence Platform Architecture](assets/architecture.webp)
 
 ## Project Documentation
 
 Refer to the `docs/` folder for the project overview, requirements, proposed features and competitor analysis.
+[View Project Overview](docs/project-overview.docx)
 
 ## Project Status
 
